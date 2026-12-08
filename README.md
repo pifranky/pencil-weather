@@ -6,6 +6,10 @@ Pencil Weather is a two-player card game played on a map folded into twelve pane
 
 Play online: **https://pencil-weather.pages.dev**
 
+<a href="https://www.wildpi.com/shipped/pencil-weather?ref=badge" target="_blank"><img src="https://www.wildpi.com/badge/pencil-weather.svg" alt="Shipped on WildPi" width="250" height="54" /></a>
+
+![A showdown in hand 7: a full house ties a flush plus forest terrain on Weather Score, wins on poker rank, and builds a hearth on panel Q.](docs/shipped-showdown.jpg)
+
 ## How to play
 
 1. Choose a home at your edge of the map. At the start of each hand, harvest tokens and ante one.
@@ -30,7 +34,7 @@ npm test
 npm run build
 ```
 
-The build writes `dist/` for a static host. The hosted copy is a Cloudflare Pages project; `npm run deploy` builds and uploads `dist/` with Wrangler (`wrangler login` first, and change `--project-name` to publish your own). The game, rules, and print sheets run in the browser with bundled fonts and no runtime network services.
+The build writes `dist/` for a static host. The hosted copy is a Cloudflare Pages project; `npm run deploy` builds and uploads `dist/` with Wrangler (`wrangler login` first, and change `--project-name` to publish your own). The game, rules, and print sheets run in the browser with bundled fonts and no runtime network services; the only outside request is the WildPi badge image on the title page.
 
 ## Project structure
 

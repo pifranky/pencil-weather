@@ -30,6 +30,7 @@ export function renderTitle(hasSave: boolean, seed: string | null): string {
       </div>
       ${hasSave ? '<p class="quiet mode-note">Starting a new game replaces the saved map.</p>' : ''}
       ${seed === null ? '' : `<p class="quiet mode-note seed">Seed <code>${escapeHtml(seed)}</code></p>`}
+      <a class="shipped-badge" href="https://www.wildpi.com/shipped/pencil-weather?ref=badge" target="_blank" rel="noopener"><img src="https://www.wildpi.com/badge/pencil-weather.svg" alt="Shipped on WildPi" width="250" height="54" /></a>
     </div>
     <figure class="title-map" aria-label="Illustrated Pencil Weather map">
       ${renderMap({ name: 'sample', panels: samplePanels, contested: 7 })}

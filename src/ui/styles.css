@@ -137,6 +137,8 @@ main[tabindex="-1"]:focus, #turn-title:focus { outline: none; }
 .game-modes { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.4rem; }
 .new-modes { display: flex; flex-wrap: wrap; gap: .55rem; }
 .mode-note { margin: .65rem 0 0; font-size: .9rem; }
+.shipped-badge { display: inline-block; margin-top: 1.6rem; line-height: 0; }
+.shipped-badge img { max-width: 100%; height: auto; }
 
 .play-page, .print-page { max-width: var(--page-width); margin: auto; padding: 1.8rem var(--page-gutter) 4rem; }
 .play-heading {
