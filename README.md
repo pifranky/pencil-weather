@@ -4,7 +4,7 @@
 
 Pencil Weather is a two-player card game played on a map folded into twelve panels. Bet territory tokens on a hand of hold’em, score your private cards against the contested ground, and pencil in the weather left by the winning hand. Play solo against The Cartographer, pass the screen between two players, or print the map and play with a physical deck.
 
-Play online: **https://pencil-weather.jobinleung.workers.dev**
+Play online: **https://pencil-weather.pages.dev**
 
 ## How to play
 
@@ -30,7 +30,7 @@ npm test
 npm run build
 ```
 
-The build writes `dist/` for a static host. The hosted copy runs on Cloudflare Workers static assets (`cloudflare.config.ts`); run `npm run deploy` with the [`cf` CLI](https://developers.cloudflare.com/cf/) signed in to publish your own. The game, rules, and print sheets run in the browser with bundled fonts and no runtime network services.
+The build writes `dist/` for a static host. The hosted copy is a Cloudflare Pages project; `npm run deploy` builds and uploads `dist/` with Wrangler (`wrangler login` first, and change `--project-name` to publish your own). The game, rules, and print sheets run in the browser with bundled fonts and no runtime network services.
 
 ## Project structure
 
